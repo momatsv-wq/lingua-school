@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lingua — языки для жизни и работы | Английский, испанский, немецкий онлайн</title>
+<meta name="description" content="Онлайн-курсы английского, испанского и немецкого. Бесплатный тест уровня за 5 минут, программы для поездок, работы и общения, уровни A1–B2.">
+<meta property="og:title" content="Lingua — языки для жизни и работы">
+<meta property="og:description" content="Проверьте уровень за 5 минут и получите программу под вашу цель.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%235A48F5'/%3E%3Ctext%20x='32'%20y='44'%20font-size='36'%20font-family='Arial'%20font-weight='bold'%20text-anchor='middle'%20fill='white'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F4EE; --surface:#FFFFFF; --ink:#1E1B2E; --muted:#6E6A85;
+  --brand:#5A48F5; --brand-soft:#EEEBFF; --accent:#FFB020; --accent-soft:#FFF3DC;
+  --green:#1FBF8F; --green-soft:#E3F7EF; --blue:#3B82F6; --blue-soft:#E8F1FE;
+  --line:#E8E3D8; --radius:20px; --shadow:0 10px 30px rgba(30,27,46,.08);
+  --font-display:"Unbounded",system-ui,sans-serif; --font-body:"Inter",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--font-body);background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+img{max-width:100%}
+a{color:var(--brand);text-decoration:none}
+.container{max-width:1140px;margin:0 auto;padding:0 20px}
+section{padding:84px 0}
+h1,h2,h3{font-family:var(--font-display);line-height:1.18;font-weight:600}
+h1{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:700}
+h2{font-size:clamp(1.5rem,3vw,2.2rem)}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);background:var(--brand-soft);padding:6px 14px;border-radius:999px;margin-bottom:16px}
+.section-head{max-width:640px;margin-bottom:44px}
+.section-head p{color:var(--muted);margin-top:12px}
+.lead{color:var(--muted)}
+/* ---------- buttons & chips ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 26px;border-radius:999px;font:600 1rem var(--font-body);border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;white-space:nowrap}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 24px rgba(90,72,245,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(90,72,245,.4)}
+.btn-ghost{background:var(--surface);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-sm{padding:10px 18px;font-size:.9rem}
+.btn-block{width:100%}
+.btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:500}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(247,244,238,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+header.scrolled{border-color:var(--line);box-shadow:0 6px 20px rgba(30,27,46,.06)}
+.header-inner{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font:700 1.15rem var(--font-display);color:var(--ink)}
+.logo-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#8B7CFF);color:#fff;display:grid;place-items:center;font-size:1.1rem}
+nav{display:flex;gap:22px;margin-left:auto}
+nav a{color:var(--muted);font-weight:500;font-size:.93rem;padding:6px 2px;border-bottom:2px solid transparent}
+nav a:hover,nav a.active{color:var(--ink);border-color:var(--accent)}
+.header-cta{margin-left:8px}
+.burger{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;font-size:1.2rem;color:var(--ink)}
+/* ---------- hero ---------- */
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);z-index:-1}
+.hero::before{width:420px;height:420px;background:rgba(90,72,245,.16);top:-120px;right:-80px}
+.hero::after{width:360px;height:360px;background:rgba(255,176,32,.18);bottom:-140px;left:-100px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1 span{color:var(--brand)}
+.hero .lead{margin:20px 0 28px;font-size:1.1rem;max-width:520px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 18px;box-shadow:var(--shadow)}
+.stat b{display:block;font:600 1.15rem var(--font-display)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-visual{position:relative;min-height:380px}
+.phrase-card{position:absolute;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 22px;box-shadow:var(--shadow);width:250px;animation:float 6s ease-in-out infinite}
+.phrase-card .flag{font-size:1.5rem}
+.phrase-card b{display:block;font:600 1.25rem var(--font-display);margin:6px 0 2px}
+.phrase-card span{font-size:.85rem;color:var(--muted)}
+.phrase-1{top:10px;left:6%;transform:rotate(-3deg)}
+.phrase-2{top:130px;right:2%;transform:rotate(2deg);animation-delay:1.2s}
+.phrase-3{bottom:40px;left:12%;transform:rotate(-1deg);animation-delay:2.4s}
+.level-chip{position:absolute;bottom:-6px;right:8%;background:var(--ink);color:#fff;border-radius:16px;padding:14px 20px;box-shadow:var(--shadow);animation:float 7s ease-in-out infinite;animation-delay:.6s}
+.level-chip small{color:#B9B5CC;display:block;font-size:.75rem}
+.level-chip b{font:600 1rem var(--font-display)}
+.level-chip b em{color:var(--accent);font-style:normal}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);background:var(--surface);overflow:hidden;padding:14px 0}
+.marquee-track{display:inline-flex;gap:40px;white-space:nowrap;animation:scroll 28s linear infinite;font:500 .95rem var(--font-display);color:var(--muted)}
+.marquee-track span i{font-style:normal;color:var(--accent);margin-right:40px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+/* ---------- test ---------- */
+.test-card{max-width:780px;margin:0 auto;background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:32px}
+.lang-tabs{display:flex;background:#EFECE4;border-radius:999px;padding:4px;margin-bottom:26px}
+.lang-tab{flex:1;border:0;background:none;border-radius:999px;padding:10px;font:600 .95rem var(--font-body);color:var(--muted);cursor:pointer;transition:.18s}
+.lang-tab.active{background:var(--surface);color:var(--brand);box-shadow:0 3px 10px rgba(30,27,46,.1)}
+.test-intro{text-align:center;padding:16px 0 6px}
+.test-intro .big{font-size:3rem}
+.test-intro h3{font-size:1.3rem;margin:10px 0 8px}
+.test-intro p{color:var(--muted);max-width:460px;margin:0 auto 20px}
+.test-meta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.progress{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:14px 0 24px}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));border-radius:99px;transition:width .35s}
+.q-top{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--muted);font-weight:600}
+.q-text{font:600 1.2rem var(--font-display);margin:14px 0 20px;line-height:1.45}
+.options{display:grid;gap:10px}
+.option{display:flex;align-items:center;gap:12px;text-align:left;padding:13px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--surface);font:500 1rem var(--font-body);cursor:pointer;transition:.15s;color:var(--ink)}
+.option:hover{border-color:var(--brand)}
+.option.selected{border-color:var(--brand);background:var(--brand-soft)}
+.opt-key{flex:none;width:28px;height:28px;border-radius:50%;background:#EFECE4;display:grid;place-items:center;font-size:.8rem;font-weight:700;color:var(--muted)}
+.option.selected .opt-key{background:var(--brand);color:#fff}
+.test-nav{display:flex;justify-content:space-between;align-items:center;margin-top:22px;gap:10px;flex-wrap:wrap}
+.link-btn{background:none;border:0;color:var(--muted);font:500 .9rem var(--font-body);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.link-btn:hover{color:var(--brand)}
+.test-note{max-width:780px;margin:16px auto 0;text-align:center;font-size:.83rem;color:var(--muted)}
+.result{text-align:center;padding:8px 0}
+.result .score{font:700 2.6rem var(--font-display)}
+.result .score small{font-size:1.1rem;color:var(--muted);font-weight:500}
+.level-badge{display:inline-block;font:600 1.05rem var(--font-display);color:#fff;background:linear-gradient(135deg,var(--brand),#8B7CFF);padding:10px 24px;border-radius:999px;margin:14px 0 10px}
+.result p{color:var(--muted);max-width:480px;margin:0 auto}
+.result-break{max-width:420px;margin:22px auto;text-align:left;display:grid;gap:8px}
+.rb-row{display:grid;grid-template-columns:110px 1fr 40px;align-items:center;gap:12px;font-size:.85rem;font-weight:600}
+.rb-row .bar{height:7px;background:var(--line);border-radius:99px;overflow:hidden}
+.rb-row .bar i{display:block;height:100%;background:var(--green);border-radius:99px}
+.rb-row span:last-child{text-align:right;color:var(--muted)}
+.result-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+/* ---------- cards / grids ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card .icon{font-size:2rem;width:60px;height:60px;border-radius:16px;display:grid;place-items:center;margin-bottom:18px}
+.card h3{font-size:1.12rem;margin-bottom:10px}
+.card>p{color:var(--muted);font-size:.95rem}
+.card ul{list-style:none;margin:16px 0;display:grid;gap:8px;font-size:.92rem}
+.card ul li{padding-left:26px;position:relative}
+.card ul li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.card .meta{font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px;margin-top:auto}
+.card .card-link{margin-top:14px;font-weight:600;background:none;border:0;padding:0;text-align:left;color:var(--brand);cursor:pointer;font-size:.95rem}
+.card .card-link:hover{text-decoration:underline;text-underline-offset:3px}
+.i-travel{background:var(--blue-soft)}.i-work{background:var(--brand-soft)}.i-talk{background:var(--accent-soft)}
+/* levels */
+.level-card{border-top:4px solid var(--line)}
+.level-card .tag{font:600 1rem var(--font-display);width:46px;height:46px;border-radius:12px;display:grid;place-items:center;color:#fff;margin-bottom:14px}
+.lv-a1{border-top-color:var(--green)}.lv-a1 .tag{background:var(--green)}
+.lv-a2{border-top-color:var(--blue)}.lv-a2 .tag{background:var(--blue)}
+.lv-b1{border-top-color:var(--brand)}.lv-b1 .tag{background:var(--brand)}
+.lv-b2{border-top-color:var(--accent)}.lv-b2 .tag{background:var(--accent)}
+.level-card h3{font-size:1rem}
+/* ---------- dark band: how ---------- */
+.band{background:var(--ink);color:#fff}
+.band .eyebrow{background:rgba(255,176,32,.15);color:var(--accent)}
+.band .section-head p{color:#B9B5CC}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.step .num{font:600 1.6rem var(--font-display);color:var(--accent)}
+.step h3{font-size:1.02rem;margin:12px 0 8px}
+.step p{color:#B9B5CC;font-size:.92rem}
+/* ---------- pricing ---------- */
+.price-card{position:relative;text-align:left}
+.price-card .price{font:700 1.9rem var(--font-display);margin:14px 0 2px}
+.price-card .price small{font:500 .9rem var(--font-body);color:var(--muted)}
+.price-card .for{font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.price-card.popular{border:2px solid var(--brand)}
+.pop-badge{position:absolute;top:-14px;left:24px;background:var(--brand);color:#fff;font-size:.75rem;font-weight:700;padding:5px 14px;border-radius:999px}
+.price-card .btn{margin-top:18px}
+.pricing-note{text-align:center;font-size:.8rem;color:var(--muted);margin-top:20px}
+/* ---------- teachers & reviews ---------- */
+.avatar{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;color:#fff;font:600 1.2rem var(--font-display);margin-bottom:16px}
+.av-1{background:linear-gradient(135deg,#5A48F5,#8B7CFF)}.av-2{background:linear-gradient(135deg,#F59E0B,#F97316)}.av-3{background:linear-gradient(135deg,#1FBF8F,#3B82F6)}
+.teacher .role{font-size:.85rem;color:var(--brand);font-weight:600;margin-bottom:10px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto;padding-top:14px}
+.tags span{font-size:.75rem;font-weight:600;background:#EFECE4;border-radius:999px;padding:5px 12px;color:var(--muted)}
+.stars{color:var(--accent);letter-spacing:2px;margin-bottom:12px}
+.review blockquote{font-size:.95rem;color:var(--ink);margin-bottom:16px}
+.review .who{margin-top:auto;font-size:.85rem;color:var(--muted)}
+.review .who b{color:var(--ink);display:block}
+/* ---------- FAQ ---------- */
+.faq{max-width:780px;margin:0 auto;display:grid;gap:12px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.faq summary{font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 1.5rem var(--font-body);color:var(--brand);transition:transform .2s;flex:none}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--muted);margin-top:12px;font-size:.95rem}
+/* ---------- signup ---------- */
+.signup-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.signup-info ul{list-style:none;display:grid;gap:14px;margin-top:22px}
+.signup-info li{display:flex;gap:12px;font-size:.95rem}
+.signup-info li::before{content:"→";color:var(--brand);font-weight:700}
+.form-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:32px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.82rem;font-weight:600;margin-bottom:6px}
+.field input,.field select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#FBFAF7;font:400 1rem var(--font-body);color:var(--ink);transition:border-color .15s}
+.field input:focus,.field select:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-note{font-size:.8rem;color:var(--muted);margin:14px 0 18px}
+.error{color:#D64545;font-size:.85rem;margin-bottom:12px;display:none}
+.success{display:none;background:var(--green-soft);border:1px solid var(--green);border-radius:14px;padding:16px;margin-bottom:16px;font-size:.92rem}
+.leads-box{margin-top:22px;border-top:1px dashed var(--line);padding-top:16px}
+.leads-box h4{font-size:.85rem;margin-bottom:10px}
+.lead-item{display:flex;justify-content:space-between;gap:12px;font-size:.83rem;padding:8px 0;border-bottom:1px dashed var(--line);color:var(--muted)}
+.lead-item b{color:var(--ink)}
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#B9B5CC;padding:48px 0 32px;font-size:.9rem}
+.footer-grid{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:28px}
+footer .logo{color:#fff}
+footer nav{margin:0;display:flex;gap:18px;flex-wrap:wrap}
+footer nav a{color:#B9B5CC;border:0}
+footer nav a:hover{color:#fff}
+.footer-note{border-top:1px solid rgba(255,255,255,.12);padding-top:20px;font-size:.78rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--accent)}
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+/* ---------- responsive ---------- */
+@media (max-width:1000px){
+  .grid-4,.steps{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-visual{min-height:340px;max-width:480px}
+}
+@media (max-width:860px){
+  nav.main-nav{position:absolute;top:72px;left:0;right:0;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:10px 20px 18px;display:none;box-shadow:var(--shadow)}
+  nav.main-nav.open{display:flex}
+  nav.main-nav a{padding:12px 4px;border-bottom:1px solid var(--line)}
+  .burger{display:block}
+  .header-cta{display:none}
+  .grid-3{grid-template-columns:1fr}
+  .signup-grid{grid-template-columns:1fr}
+  section{padding:60px 0}
+}
+@media (max-width:560px){
+  .grid-4,.steps,.field-row{grid-template-columns:1fr}
+  .test-card,.form-card{padding:22px}
+  .phrase-card{width:210px;padding:14px 16px}
+  .hero-actions .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">L</span>Lingua</a>
+    <nav class="main-nav" id="nav" aria-label="Основная навигация">
+      <a href="#placement">Тест уровня</a>
+      <a href="#goals">Программы</a>
+      <a href="#levels">Уровни</a>
+      <a href="#formats">Форматы</a>
+      <a href="#teachers">Преподаватели</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="#signup">Записаться</a>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Английский · Испанский · Немецкий</span>
+      <h1>Языки для <span>жизни</span> и <span>работы</span></h1>
+      <p class="lead">Проверьте английский, испанский или немецкий за 5 минут. По результату подберём курс от A1 до B2 — под ваши цели: поездки, работу или свободное общение.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#placement" data-cta="hero_test">Пройти тест уровня →</a>
+        <a class="btn btn-ghost" href="#goals" data-cta="hero_courses">Выбрать курс</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>3 языка</b><span>английский, испанский, немецкий</span></div>
+        <div class="stat"><b>A1–B2</b><span>четыре уровня программ</span></div>
+        <div class="stat"><b>≈5 минут</b><span>бесплатный тест, без регистрации</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="phrase-card phrase-1"><span class="flag">🇬🇧</span><b>Hello!</b><span>«Привет!» — с этого всё начинается</span></div>
+      <div class="phrase-card phrase-2"><span class="flag">🇪🇸</span><b>¡Hola!</b><span>«Привет!» — испанский для поездок</span></div>
+      <div class="phrase-card phrase-3"><span class="flag">🇩🇪</span><b>Hallo!</b><span>«Привет!» — немецкий для работы</span></div>
+      <div class="level-chip"><small>Ваш результат теста</small><small><b>A2 → <em>B1</em></b></small></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Hello 👋 <i>·</i> ¡Hola! ☀️ <i>·</i> Hallo! 🥨 <i>·</i> Nice to meet you <i>·</i> Mucho gusto <i>·</i> Freut mich <i>·</i> 12 вопросов · 5 минут <i>·</i> A1 → B2 <i>·</i></span>
+    <span>Hello 👋 <i>·</i> ¡Hola! ☀️ <i>·</i> Hallo! 🥨 <i>·</i> Nice to meet you <i>·</i> Mucho gusto <i>·</i> Freut mich <i>·</i> 12 вопросов · 5 минут <i>·</i> A1 → B2 <i>·</i></span>
+  </div>
+</div>
+
+<!-- ================= PLACEMENT TEST ================= -->
+<section id="placement">
+  <div class="container">
+    <div class="section-head reveal" style="text-align:center;max-width:640px;margin-inline:auto">
+      <span class="eyebrow">Placement test</span>
+      <h2>Выберите язык для теста</h2>
+      <p>12 вопросов по грамматике и лексике, от простых к сложным. В конце — ваш уровень и рекомендация по курсу.</p>
+    </div>
+    <div class="test-card reveal">
+      <div class="lang-tabs" role="tablist" aria-label="Язык теста">
+        <button class="lang-tab active" role="tab" aria-selected="true" data-lang="en">🇬🇧 Английский</button>
+        <button class="lang-tab" role="tab" aria-selected="false" data-lang="es">🇪🇸 Испанский</button>
+        <button class="lang-tab" role="tab" aria-selected="false" data-lang="de">🇩🇪 Немецкий</button>
+      </div>
+      <div id="test-body" aria-live="polite"></div>
+      <noscript><p style="text-align:center;color:#D64545">Для прохождения теста включите JavaScript.</p></noscript>
+    </div>
+    <p class="test-note">Рекомендация основана на коротком письменном тесте. Разговор и аудирование он не оценивает.</p>
+  </div>
+</section>
+
+<!-- ================= GOALS ================= -->
+<section id="goals">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Программы</span>
+      <h2>Для чего вам язык?</h2>
+      <p>Три программы с одинаковой грамматической базой, но разной лексикой и практикой. Цель можно сменить в любой момент.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card reveal">
+        <div class="icon i-travel">✈️</div>
+        <h3>Поездки</h3>
+        <p>Разобраться с бронированием, спросить дорогу и решить проблему в отеле.</p>
+        <ul>
+          <li>Аэропорт, отель, ресторан, транспорт</li>
+          <li>Диалоги в типовых ситуациях</li>
+          <li>Экстренные случаи: аптека, врач, полиция</li>
+        </ul>
+        <div class="meta">8 недель · 2 занятия в неделю · уровни A1–B1</div>
+        <button class="card-link" data-goal="travel">Курс для поездок →</button>
+      </article>
+      <article class="card reveal">
+        <div class="icon i-work">💼</div>
+        <h3>Работа</h3>
+        <p>Представиться на собеседовании, написать коллеге и обсудить задачу.</p>
+        <ul>
+          <li>Собеседование и самопрезентация</li>
+          <li>Деловая переписка и созвоны</li>
+          <li>Обсуждение задач, дедлайнов и планов</li>
+        </ul>
+        <div class="meta">10 недель · 2 занятия в неделю · уровни A2–B2</div>
+        <button class="card-link" data-goal="work">Курс для работы →</button>
+      </article>
+      <article class="card reveal">
+        <div class="icon i-talk">💬</div>
+        <h3>Общение</h3>
+        <p>Поддержать знакомство, рассказать о себе и понять собеседника.</p>
+        <ul>
+          <li>Small talk и разговор о себе</li>
+          <li>Фильмы, музыка и новости в оригинале</li>
+          <li>Разговорный клуб каждую неделю</li>
+        </ul>
+        <div class="meta">8 недель · 2 занятия в неделю · уровни A1–B2</div>
+        <button class="card-link" data-goal="talk">Курс для общения →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= LEVELS ================= -->
+<section id="levels">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Уровни</span>
+      <h2>Уровни курсов A1–B2</h2>
+      <p>Шкала CEFR — международный стандарт. Каждый уровень заканчивается срезом прогресса, чтобы вы видели, за что платите.</p>
+    </div>
+    <div class="grid-4">
+      <article class="card level-card lv-a1 reveal">
+        <span class="tag">A1</span><h3>Начальный</h3>
+        <ul>
+          <li>Знакомство и базовые вопросы</li>
+          <li>Простые ситуации в городе</li>
+          <li>Настоящее время, базовая лексика</li>
+        </ul>
+        <div class="meta">≈8–10 недель с нуля</div>
+      </article>
+      <article class="card level-card lv-a2 reveal">
+        <span class="tag">A2</span><h3>Базовый</h3>
+        <ul>
+          <li>Повседневные диалоги и поездки</li>
+          <li>Разговор о планах и прошлом</li>
+          <li>Простая переписка</li>
+        </ul>
+        <div class="meta">следующая цель — B1</div>
+      </article>
+      <article class="card level-card lv-b1 reveal">
+        <span class="tag">B1</span><h3>Средний</h3>
+        <ul>
+          <li>Связный рассказ о событиях</li>
+          <li>Переписка и обсуждение знакомых тем</li>
+          <li>Уверенность в поездках и на работе</li>
+        </ul>
+        <div class="meta">следующая цель — B2</div>
+      </article>
+      <article class="card level-card lv-b2 reveal">
+        <span class="tag">B2</span><h3>Продвинутый средний</h3>
+        <ul>
+          <li>Аргументация и дискуссии</li>
+          <li>Разбор статей и текстов</li>
+          <li>Разговор на сложные темы</li>
+        </ul>
+        <div class="meta">подготовка к экзаменам</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW (dark band) ================= -->
+<section class="band" id="how">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Как проходит обучение</span>
+      <h2>От теста до первого диалога — четыре шага</h2>
+      <p>Никаких «купи курс, а потом разберёмся». Сначала уровень и цель, потом программа.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">01</div><h3>Тест уровня</h3><p>12 вопросов за 5 минут. Сразу видите уровень и разбивку по темам.</p></div>
+      <div class="step reveal"><div class="num">02</div><h3>Программа под цель</h3><p>Поездки, работа или общение — лексика и практика под вашу задачу.</p></div>
+      <div class="step reveal"><div class="num">03</div><h3>Занятия с преподавателем</h3><p>Онлайн, 50 минут, дважды в неделю. Теория сразу закрепляется в разговоре.</p></div>
+      <div class="step reveal"><div class="num">04</div><h3>Срез прогресса</h3><p>Каждые 4 недели — короткий срез: что освоено, что дальше, куда растёте.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FORMATS / PRICING ================= -->
+<section id="formats">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Форматы и цены</span>
+      <h2>Выберите свой темп</h2>
+      <p>Все форматы включают платформу с тренажёрами и домашними заданиями. Разница — в количестве живого общения.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card price-card reveal">
+        <h3>Самостоятельно</h3>
+        <div class="price">3 900 ₽ <small>/ мес</small></div>
+        <p class="for">Для тех, кто умеет держать темп сам</p>
+        <ul>
+          <li>Видеоуроки и интерактивные упражнения</li>
+          <li>Тренажёр слов и разговорник</li>
+          <li>Проверка письменных заданий</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-format="self">Выбрать формат</button>
+      </article>
+      <article class="card price-card popular reveal">
+        <span class="pop-badge">Популярный</span>
+        <h3>Мини-группа</h3>
+        <div class="price">7 900 ₽ <small>/ мес</small></div>
+        <p class="for">4–6 человек одного уровня</p>
+        <ul>
+          <li>8 живых занятий в месяц по 50 минут</li>
+          <li>Разговорный клуб каждую неделю</li>
+          <li>Всё из формата «Самостоятельно»</li>
+          <li>Срез прогресса каждые 4 недели</li>
+        </ul>
+        <button class="btn btn-primary btn-block" data-format="group">Выбрать формат</button>
+      </article>
+      <article class="card price-card reveal">
+        <h3>Индивидуально</h3>
+        <div class="price">14 900 ₽ <small>/ мес</small></div>
+        <p class="for">Максимальная скорость под вашу цель</p>
+        <ul>
+          <li>8 занятий один на один, гибкое расписание</li>
+          <li>Программа полностью под вашу задачу</li>
+          <li>Всё из формата «Мини-группа»</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-format="individual">Выбрать формат</button>
+      </article>
+    </div>
+    <p class="pricing-note">Цены и тарифы — учебный пример для демонстрации сайта.</p>
+  </div>
+</section>
+
+<!-- ================= TEACHERS ================= -->
+<section id="teachers">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Преподаватели</span>
+      <h2>По одному на каждый язык — пока так 🙂</h2>
+      <p>Подбираем преподавателя под цель и темп. Не сложился контакт — меняем без объяснений.</p>
+    </div>
+    <div class="grid-3">
+      <article class="card teacher reveal">
+        <div class="avatar av-1">МК</div>
+        <h3>Мария Ковалёва</h3>
+        <div class="role">Английский · 8 лет опыта</div>
+        <p>Специализация — разговорный английский и подготовка к собеседованиям. Любит учить через сериалы и живые диалоги.</p>
+        <div class="tags"><span>CELTA</span><span>A1–B2</span><span>Работа</span></div>
+      </article>
+      <article class="card teacher reveal">
+        <div class="avatar av-2">ДФ</div>
+        <h3>Диего Фернандес</h3>
+        <div class="role">Испанский · носитель, Валенсия</div>
+        <p>Готовит к поездкам и переезду. На занятиях — только испанский с первого урока, но без стресса и с юмором.</p>
+        <div class="tags"><span>DELE</span><span>A1–B1</span><span>Поездки</span></div>
+      </article>
+      <article class="card teacher reveal">
+        <div class="avatar av-3">АШ</div>
+        <h3>Анна Штайн</h3>
+        <div class="role">Немецкий · 7 лет опыта</div>
+        <p>Деловой немецкий и релокация: документы, собеседования, общение с коллегами. Объясняет грамматику без боли.</p>
+        <div class="tags"><span>Goethe C2</span><span>A1–B2</span><span>Работа</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Отзывы</span>
+      <h2>Что говорят студенты</h2>
+    </div>
+    <div class="grid-3">
+      <article class="card review reveal">
+        <div class="stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote>«Тест показал A2, хотя я думала, что застряла на A1. Через три месяца занятий срез показал B1 — впервые увидела прогресс в цифрах, а не „кажется, стало легче“.»</blockquote>
+        <div class="who"><b>Алина</b>Английский · A2 → B1 · формат «Мини-группа»</div>
+      </article>
+      <article class="card review reveal">
+        <div class="stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote>«Брал испанский перед поездкой. В отеле в Валенсии сам решил проблему с бронью — ради этого момента всё и затевалось.»</blockquote>
+        <div class="who"><b>Марат</b>Испанский · курс для поездок</div>
+      </article>
+      <article class="card review reveal">
+        <div class="stars" aria-label="5 из 5">★★★★★</div>
+        <blockquote>«Нужен был немецкий для работы с партнёрами. Через два месяца провела первый созвон без переводчика. Преподаватель — золото.»</blockquote>
+        <div class="who"><b>Ольга</b>Немецкий · курс для работы · индивидуально</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq">
+  <div class="container">
+    <div class="section-head reveal" style="text-align:center;margin-inline:auto">
+      <span class="eyebrow">FAQ</span>
+      <h2>Частые вопросы</h2>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>Как определяется мой уровень?</summary>
+        <p>Короткий письменный тест из 12 вопросов даёт предварительный уровень по шкале CEFR (A1–B2). На первом занятии преподаватель уточняет его в разговоре — письменный тест не оценивает аудирование и говорение.</p>
+      </details>
+      <details>
+        <summary>Сколько длится курс и сколько нужно заниматься?</summary>
+        <p>Один уровень — примерно 8–10 недель при двух занятиях в неделю по 50 минут плюс 15–20 минут самостоятельной практики в день. Темп можно調整 под себя: замедлить или ускорить.</p>
+      </details>
+      <details>
+        <summary>Можно ли сменить преподавателя или язык?</summary>
+        <p>Да, в любой момент и без объяснения причин. Прогресс по пройденным темам сохраняется, а при смене языка просто проходите новый тест.</p>
+      </details>
+      <details>
+        <summary>Что будет, если я пропущу занятие?</summary>
+        <p>Запись и материалы урока остаются на платформе. В индивидуальном формате занятие можно перенести, предупредив преподавателя заранее; в группе — догнать по записи и домашке.</p>
+      </details>
+      <details>
+        <summary>Выдаёте ли вы сертификат?</summary>
+        <p>После каждого уровня — внутренний сертификат с описанием освоенных навыков. Для международных экзаменов (IELTS, DELE, Goethe) есть отдельные треки подготовки на уровне B2.</p>
+      </details>
+      <details>
+        <summary>Это настоящая школа?</summary>
+        <p>Нет, это учебный проект для воркшопа по веб-аналитике. Заявки никуда не отправляются и хранятся только в вашем браузере, а преподаватели, отзывы и цены — демонстрационные.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SIGNUP ================= -->
+<section id="signup">
+  <div class="container signup-grid">
+    <div class="signup-info reveal">
+      <span class="eyebrow">Заявка</span>
+      <h2>Записаться на курс</h2>
+      <p class="lead" style="margin-top:12px">Оставьте заявку — уровень из теста подставится автоматически, а программа соберётся под вашу цель.</p>
+      <ul>
+        <li>Уровень и язык из теста — уже в форме, ничего не потеряется</li>
+        <li>Оплата не нужна: это учебная демонстрация</li>
+        <li>Данные остаются в вашем браузере и никуда не отправляются</li>
+      </ul>
+    </div>
+    <div class="form-card reveal">
+      <div class="success" id="form-success" role="status"></div>
+      <form id="lead-form" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-name">Имя</label>
+            <input id="f-name" name="name" type="text" placeholder="Как к вам обращаться" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-email">Email</label>
+            <input id="f-email" name="email" type="email" placeholder="student@example.com" autocomplete="email" required>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-lang">Язык</label>
+            <select id="f-lang" name="lang">
+              <option value="en">Английский</option>
+              <option value="es">Испанский</option>
+              <option value="de">Немецкий</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-level">Уровень</label>
+            <select id="f-level" name="level">
+              <option value="unknown">Пока не знаю</option>
+              <option value="A1">A1 · Начальный</option>
+              <option value="A2">A2 · Базовый</option>
+              <option value="B1">B1 · Средний</option>
+              <option value="B2">B2 · Продвинутый средний</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-goal">Цель</label>
+            <select id="f-goal" name="goal">
+              <option value="travel">Поездки</option>
+              <option value="work">Работа</option>
+              <option value="talk">Общение</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-format">Формат</label>
+            <select id="f-format" name="format">
+              <option value="group">Мини-группа</option>
+              <option value="individual">Индивидуально</option>
+              <option value="self">Самостоятельно</option>
+            </select>
+          </div>
+        </div>
+        <p class="error" id="form-error"></p>
+        <button class="btn btn-primary btn-block" type="submit">Сохранить заявку</button>
+        <p class="form-note">Это учебная форма. Заявка сохранится в этой вкладке. Для проверки можно указать условное имя и student@example.com.</p>
+      </form>
+      <div class="leads-box" id="leads-box" hidden>
+        <h4>Заявки в этой вкладке</h4>
+        <div id="leads-list"></div>
+        <button class="link-btn" id="leads-clear" style="margin-top:10px">Очистить список</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top"><span class="logo-mark">L</span>Lingua</a>
+        <p style="margin-top:10px;max-width:280px">Языки для жизни и работы. Английский, испанский и немецкий онлайн.</p>
+      </div>
+      <nav aria-label="Навигация в футере">
+        <a href="#placement">Тест</a>
+        <a href="#goals">Программы</a>
+        <a href="#levels">Уровни</a>
+        <a href="#formats">Форматы</a>
+        <a href="#faq">FAQ</a>
+        <a href="#signup">Записаться</a>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <span>© <span id="year"></span> Lingua. Учебный проект: преподаватели, отзывы и цены — демонстрационные.</span>
+      <span><a href="https://github.com/momatsv-wq/web-analytics-workshop" target="_blank" rel="noopener">Исходный код на GitHub</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   АНАЛИТИКА (для воркшопа).
+   События складываются в window.dataLayer. Чтобы подключить
+   GA4 или Яндекс.Метрику, добавьте их счётчик в <head> и
+   отправляйте события из dataLayer (GTM) или замените track().
+   ============================================================ */
+window.dataLayer = window.dataLayer || [];
+function track(event, params) {
+  var payload = Object.assign({ event: event, ts: Date.now() }, params || {});
+  window.dataLayer.push(payload);
+  console.debug('[analytics]', payload);
+}
+
+var $ = function (s, r) { return (r || document).querySelector(s); };
+var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+$('#year').textContent = new Date().getFullYear();
+
+/* ---------- header ---------- */
+var header = $('header');
+window.addEventListener('scroll', function () {
+  header.classList.toggle('scrolled', window.scrollY > 8);
+}, { passive: true });
+
+var burger = $('#burger'), nav = $('#nav');
+burger.addEventListener('click', function () {
+  var open = nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open);
+  burger.textContent = open ? '✕' : '☰';
+});
+$$('a', nav).forEach(function (a) {
+  a.addEventListener('click', function () {
+    nav.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
+    burger.textContent = '☰';
+  });
+});
+
+/* активный пункт меню */
+var navLinks = $$('nav.main-nav a');
+var sectionObserver = new IntersectionObserver(function (entries) {
+  entries.forEach(function (en) {
+    if (en.isIntersecting) {
+      navLinks.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+      });
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+$$('main section[id]').forEach(function (s) { sectionObserver.observe(s); });
+
+/* ---------- появление блоков ---------- */
+var revealObserver = new IntersectionObserver(function (entries) {
+  entries.forEach(function (en) {
+    if (en.isIntersecting) { en.target.classList.add('in'); revealObserver.unobserve(en.target); }
+  });
+}, { threshold: 0.12 });
+$$('.reveal').forEach(function (el) {
+  if (prefersReduced) el.classList.add('in'); else revealObserver.observe(el);
+});
+
+/* ============================================================
+   ТЕСТ УРОВНЯ
+   ============================================================ */
+var LANGS = {
+  en: { name: 'Английский', flag: '🇬🇧' },
+  es: { name: 'Испанский', flag: '🇪🇸' },
+  de: { name: 'Немецкий', flag: '🇩🇪' }
+};
+
+var QUESTIONS = {
+  en: [
+    { q: '___ name is Anna.', o: ['Me', 'My', 'I', 'Mine'], a: 1 },
+    { q: 'She ___ from Spain.', o: ['are', 'am', 'is', 'be'], a: 2 },
+    { q: 'There ___ two cafés near the hotel.', o: ['are', 'is', 'am', 'be'], a: 0 },
+    { q: 'Last summer we ___ to Istanbul.', o: ['go', 'goed', 'gone', 'went'], a: 3 },
+    { q: 'I\u2019m looking ___ my keys. Have you seen them?', o: ['at', 'for', 'after', 'to'], a: 1 },
+    { q: 'This task is ___ than the previous one.', o: ['more easy', 'easiest', 'easier', 'the easiest'], a: 2 },
+    { q: 'If I have time tonight, I ___ you.', o: ['will call', 'would call', 'called', 'was calling'], a: 0 },
+    { q: 'I\u2019ve lived here ___ 2019.', o: ['for', 'from', 'at', 'since'], a: 3 },
+    { q: 'The report ___ by the team yesterday.', o: ['finished', 'was finished', 'has finished', 'is finished'], a: 1 },
+    { q: 'By the time we arrived, the meeting ___.', o: ['has already started', 'already starts', 'had already started', 'is already starting'], a: 2 },
+    { q: 'I wish I ___ more attention to the details yesterday.', o: ['had paid', 'paid', 'have paid', 'would pay'], a: 0 },
+    { q: '___ the heavy traffic, we managed to catch the train.', o: ['Although', 'However', 'Because', 'Despite'], a: 3 }
+  ],
+  es: [
+    { q: 'Me ___ Ana.', o: ['llamas', 'llamo', 'llama', 'llamamos'], a: 1 },
+    { q: 'Ella ___ de Madrid.', o: ['está', 'son', 'es', 'eres'], a: 2 },
+    { q: '___ dos cafeterías cerca del hotel.', o: ['Hay', 'Es', 'Han', 'Está'], a: 0 },
+    { q: 'Ayer ___ al cine con mis amigos.', o: ['voy', 'fue', 'fui', 'ir'], a: 2 },
+    { q: 'Estoy buscando mis llaves, ¿las has ___?', o: ['ver', 'viendo', 'vista', 'visto'], a: 3 },
+    { q: 'Este ejercicio es ___ que el anterior.', o: ['más fácil', 'muy fácil', 'más mejor', 'tan fácil'], a: 0 },
+    { q: 'Si tengo tiempo esta noche, te ___.', o: ['llamaría', 'llamaré', 'llamé', 'llamaba'], a: 1 },
+    { q: 'Vivo aquí ___ 2019.', o: ['hace', 'por', 'desde', 'durante'], a: 2 },
+    { q: 'El informe ___ ayer por el equipo.', o: ['terminó', 'ha terminado', 'es terminado', 'fue terminado'], a: 3 },
+    { q: 'Cuando llegamos, la reunión ya ___.', o: ['había empezado', 'ha empezado', 'empezará', 'empieza'], a: 0 },
+    { q: 'Ojalá ___ más atención a los detalles ayer.', o: ['presté', 'hubiera prestado', 'he prestado', 'prestaré'], a: 1 },
+    { q: '___ el tráfico intenso, conseguimos llegar al tren.', o: ['Aunque', 'Sin embargo', 'A pesar de', 'Porque'], a: 2 }
+  ],
+  de: [
+    { q: 'Ich ___ Anna.', o: ['heißt', 'heiße', 'heißen', 'bist'], a: 1 },
+    { q: 'Anna ___ aus Spanien.', o: ['kommen', 'kommt', 'komme', 'kommst'], a: 1 },
+    { q: 'In der Nähe vom Hotel ___ zwei Cafés.', o: ['gibt es', 'gibt', 'geben', 'gibst'], a: 0 },
+    { q: 'Letzten Sommer ___ wir nach Istanbul gefahren.', o: ['haben', 'werden', 'sind', 'war'], a: 2 },
+    { q: 'Ich suche ___ meinem Schlüssel.', o: ['für', 'nach', 'über', 'mit'], a: 1 },
+    { q: 'Diese Aufgabe ist ___ als die vorige.', o: ['am einfachsten', 'einfach', 'mehr einfach', 'einfacher'], a: 3 },
+    { q: 'Wenn ich heute Abend Zeit habe, ___ ich dich an.', o: ['rufe', 'rufen', 'rufst', 'rief'], a: 0 },
+    { q: 'Ich wohne hier ___ 2019.', o: ['vor', 'seit', 'für', 'um'], a: 1 },
+    { q: 'Der Bericht ___ gestern vom Team fertiggestellt.', o: ['hat', 'wurde', 'ist', 'wird'], a: 1 },
+    { q: 'Als wir ankamen, ___ das Meeting schon begonnen.', o: ['hat', 'ist', 'hatte', 'war'], a: 2 },
+    { q: 'Ich wünschte, ich ___ mehr auf die Details geachtet.', o: ['hätte', 'habe', 'werde', 'bin'], a: 0 },
+    { q: '___ des starken Verkehrs haben wir den Zug noch erreicht.', o: ['Wegen', 'Obwohl', 'Trotz', 'Während'], a: 2 }
+  ]
+};
+
+var LEVEL_INFO = {
+  A1: { title: 'A1 · Начальный', advice: 'Начните с курса A1: заложим базу и быстро выведем вас в простые диалоги.' },
+  A2: { title: 'A2 · Базовый', advice: 'Ваша точка старта — A2. Ближайшая цель — уверенный B1: связные рассказы и переписка.' },
+  B1: { title: 'B1 · Средний', advice: 'Отличная база! Курс уровня B1 закрепит беглость, а следующая цель — B2.' },
+  B2: { title: 'B2 · Продвинутый средний', advice: 'Сильный результат. Отшлифуем беглость: дискуссии, сложные тексты, экзамены.' }
+};
+var BLOCKS = ['A1 · база', 'A2 · повседневное', 'B1 · средний', 'B2 · продвинутый'];
+
+var testBody = $('#test-body');
+var lang = 'en', step = 0, answers = [], lastLevel = null;
+
+function resetAnswers() { answers = new Array(12).fill(null); }
+resetAnswers();
+
+function levelFor(score) {
+  if (score <= 3) return 'A1';
+  if (score <= 6) return 'A2';
+  if (score <= 9) return 'B1';
+  return 'B2';
+}
+
+function renderIntro() {
+  testBody.innerHTML =
+    '<div class="test-intro">' +
+    '<div class="big">' + LANGS[lang].flag + '</div>' +
+    '<h3>Тест по языку: ' + LANGS[lang].name + '</h3>' +
+    '<p>Вопросы идут от простых к сложным. Отвечайте честно — так рекомендация будет точнее. Подсказки и гугл запрещены 😉</p>' +
+    '<div class="test-meta"><span class="chip">12 вопросов</span><span class="chip">≈5 минут</span><span class="chip">Грамматика и лексика</span></div>' +
+    '<button class="btn btn-primary" id="test-start">Начать тест →</button>' +
+    '</div>';
+  $('#test-start').addEventListener('click', function () {
+    step = 0; resetAnswers();
+    track('test_start', { language: lang });
+    renderQuestion();
+  });
+}
+
+function answeredCount() { return answers.filter(function (a) { return a !== null; }).length; }
+
+function renderQuestion() {
+  var q = QUESTIONS[lang][step];
+  var letters = ['A', 'B', 'C', 'D'];
+  var html =
+    '<div class="q-top"><span>Вопрос ' + (step + 1) + ' / 12</span><span>' + LANGS[lang].flag + ' ' + LANGS[lang].name + '</span></div>' +
+    '<div class="progress"><div class="progress-fill" id="pfill" style="width:' + (answeredCount() / 12 * 100) + '%"></div></div>' +
+    '<div class="q-text">' + q.q + '</div>' +
+    '<div class="options" role="group" aria-label="Варианты ответа">';
+  q.o.forEach(function (opt, i) {
+    html += '<button class="option' + (answers[step] === i ? ' selected' : '') + '" data-i="' + i + '">' +
+      '<span class="opt-key">' + letters[i] + '</span><span>' + opt + '</span></button>';
+  });
+  html += '</div><div class="test-nav">' +
+    '<div>' + (step > 0 ? '<button class="link-btn" id="q-back">← Назад</button>' : '') +
+    ' <button class="link-btn" id="q-reset">Сменить язык</button></div>' +
+    '<button class="btn btn-primary" id="q-next"' + (answers[step] === null ? ' disabled' : '') + '>' +
+    (step === 11 ? 'Показать результат' : 'Дальше →') + '</button></div>';
+  testBody.innerHTML = html;
+
+  $$('.option', testBody).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      answers[step] = Number(btn.dataset.i);
+      $$('.option', testBody).forEach(function (b) { b.classList.remove('selected'); });
+      btn.classList.add('selected');
+      $('#q-next').disabled = false;
+      $('#pfill').style.width = (answeredCount() / 12 * 100) + '%';
+    });
+  });
+  $('#q-next').addEventListener('click', function () {
+    if (answers[step] === null) return;
+    if (step < 11) { step++; renderQuestion(); }
+    else renderResult();
+  });
+  var back = $('#q-back');
+  if (back) back.addEventListener('click', function () { step--; renderQuestion(); });
+  $('#q-reset').addEventListener('click', function () { resetAnswers(); renderIntro(); });
+}
+
+function renderResult() {
+  var qs = QUESTIONS[lang];
+  var score = answers.reduce(function (s, a, i) { return s + (a === qs[i].a ? 1 : 0); }, 0);
+  var level = levelFor(score);
+  lastLevel = level;
+  track('test_complete', { language: lang, score: score, level: level });
+
+  var rows = '';
+  for (var b = 0; b < 4; b++) {
+    var correct = 0;
+    for (var i = b * 3; i < b * 3 + 3; i++) if (answers[i] === qs[i].a) correct++;
+    rows += '<div class="rb-row"><span>' + BLOCKS[b] + '</span>' +
+      '<span class="bar"><i style="width:' + (correct / 3 * 100) + '%"></i></span>' +
+      '<span>' + correct + '/3</span></div>';
+  }
+
+  testBody.innerHTML =
+    '<div class="result">' +
+    '<div class="score">' + score + '<small> / 12</small></div>' +
+    '<div>правильных ответов</div>' +
+    '<div class="level-badge">' + LANGS[lang].flag + ' ' + LEVEL_INFO[level].title + '</div>' +
+    '<p>' + LEVEL_INFO[level].advice + '</p>' +
+    '<div class="result-break">' + rows + '</div>' +
+    '<div class="result-actions">' +
+    '<button class="btn btn-primary" data-enroll>Записаться на курс →</button>' +
+    '<button class="btn btn-ghost" id="test-again">Проверить другой язык</button>' +
+    '</div></div>';
+  $('#test-again').addEventListener('click', function () { resetAnswers(); renderIntro(); });
+}
+
+/* вкладки языков */
+$$('.lang-tab').forEach(function (tab) {
+  tab.addEventListener('click', function () {
+    lang = tab.dataset.lang;
+    $$('.lang-tab').forEach(function (t) {
+      var active = t === tab;
+      t.classList.toggle('active', active);
+      t.setAttribute('aria-selected', active);
+    });
+    resetAnswers();
+    renderIntro();
+    track('test_language_switch', { language: lang });
+  });
+});
+renderIntro();
+
+/* ============================================================
+   ПРЕДЗАПОЛНЕНИЕ ФОРМЫ И CTA
+   ============================================================ */
+function goToSignup() {
+  $('#signup').scrollIntoView({ behavior: prefersReduced ? 'auto' : 'smooth' });
+}
+document.addEventListener('click', function (e) {
+  var goalBtn = e.target.closest('[data-goal]');
+  if (goalBtn) {
+    $('#f-goal').value = goalBtn.dataset.goal;
+    track('cta_click', { cta: 'goal', value: goalBtn.dataset.goal });
+    goToSignup(); return;
+  }
+  var fmtBtn = e.target.closest('[data-format]');
+  if (fmtBtn) {
+    $('#f-format').value = fmtBtn.dataset.format;
+    track('cta_click', { cta: 'format', value: fmtBtn.dataset.format });
+    goToSignup(); return;
+  }
+  var enrollBtn = e.target.closest('[data-enroll]');
+  if (enrollBtn) {
+    $('#f-lang').value = lang;
+    if (lastLevel) $('#f-level').value = lastLevel;
+    track('cta_click', { cta: 'enroll_from_test', language: lang, level: lastLevel });
+    goToSignup(); return;
+  }
+  var cta = e.target.closest('[data-cta]');
+  if (cta) track('cta_click', { cta: cta.dataset.cta });
+});
+
+/* ============================================================
+   ФОРМА ЗАЯВКИ (учебная: sessionStorage)
+   ============================================================ */
+var STORAGE_KEY = 'lingua_leads';
+var form = $('#lead-form'), errBox = $('#form-error'), okBox = $('#form-success');
+
+function loadLeads() {
+  try { return JSON.parse(sessionStorage.getItem(STORAGE_KEY)) || []; }
+  catch (e) { return []; }
+}
+function saveLeads(leads) {
+  sessionStorage.setItem(STORAGE_KEY, JSON.stringify(leads));
+}
+function renderLeads() {
+  var leads = loadLeads();
+  var box = $('#leads-box'), list = $('#leads-list');
+  box.hidden = leads.length === 0;
+  list.innerHTML = '';
+  var goalNames = { travel: 'Поездки', work: 'Работа', talk: 'Общение' };
+  leads.forEach(function (l) {
+    var row = document.createElement('div');
+    row.className = 'lead-item';
+    var left = document.createElement('span');
+    var b = document.createElement('b');
+    b.textContent = l.name;               /* textContent — без XSS */
+    left.appendChild(b);
+    left.appendChild(document.createTextNode(' · ' + l.email));
+    var right = document.createElement('span');
+    right.textContent = LANGS[l.lang].name + ' · ' + l.level + ' · ' + (goalNames[l.goal] || '');
+    row.appendChild(left); row.appendChild(right);
+    list.appendChild(row);
+  });
+}
+$('#leads-clear').addEventListener('click', function () {
+  sessionStorage.removeItem(STORAGE_KEY);
+  renderLeads();
+});
+
+form.addEventListener('submit', function (e) {
+  e.preventDefault();
+  errBox.style.display = 'none';
+  okBox.style.display = 'none';
+  var name = $('#f-name').value.trim();
+  var email = $('#f-email').value.trim();
+  var error = '';
+  if (name.length < 2) error = 'Укажите имя (минимум 2 символа).';
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) error = 'Похоже, в email опечатка. Пример: student@example.com';
+  if (error) {
+    errBox.textContent = error;
+    errBox.style.display = 'block';
+    track('lead_error', { reason: error });
+    return;
+  }
+  var lead = {
+    name: name, email: email,
+    lang: $('#f-lang').value, level: $('#f-level').value,
+    goal: $('#f-goal').value, format: $('#f-format').value,
+    ts: new Date().toISOString()
+  };
+  var leads = loadLeads();
+  leads.push(lead);
+  saveLeads(leads);
+  track('lead_submit', { language: lead.lang, level: lead.level, goal: lead.goal, format: lead.format });
+  okBox.innerHTML = '<b>Заявка сохранена ✓</b><br>Это демо: в реальном проекте здесь заявка ушла бы в CRM, а вам — письмо на ' +
+    email.replace(/</g, '&lt;') + '.';
+  okBox.style.display = 'block';
+  form.reset();
+  renderLeads();
+});
+renderLeads();
+</script>
+</body>
+</html>
